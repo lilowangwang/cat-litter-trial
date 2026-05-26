@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>香豆豆腐貓砂 試用說明書</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --teal: #1D9E75;
+  --teal-light: #E1F5EE;
+  --teal-mid: #0F6E56;
+  --teal-dark: #085041;
+  --teal-border: #9FE1CB;
+  --amber-light: #FAEEDA;
+  --amber-border: #FAC775;
+  --amber-text: #633806;
+  --red-light: #FCEBEB;
+  --red-border: #F7C1C1;
+  --red-text: #791F1F;
+  --gray-bg: #F7F6F2;
+  --gray-light: #F1EFE8;
+  --text: #1a1a18;
+  --text-muted: #5F5E5A;
+  --border: rgba(0,0,0,0.1);
+  --white: #ffffff;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+  background: var(--gray-bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.page-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+/* Hero */
+.hero {
+  background: var(--teal-dark);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -60px; left: 30px;
+  width: 240px; height: 240px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.04);
+}
+.hero-eyebrow {
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--teal-border);
+  margin-bottom: .5rem;
+  font-weight: 500;
+}
+.hero-title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 26px;
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: .75rem;
+  line-height: 1.4;
+}
+.hero-sub {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.7;
+  max-width: 480px;
+}
+.hero-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 1.25rem;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 99px;
+  padding: 5px 14px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.85);
+}
+
+/* Section label */
+.section-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 2rem 0 .875rem;
+}
+
+/* Purpose grid */
+.purpose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 0;
+}
+.purpose-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+}
+.purpose-icon {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.purpose-card p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+/* Timeline */
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--white);
+}
+.tl-item {
+  padding: .875rem;
+  border-right: 1px solid var(--border);
+}
+.tl-item:last-child { border-right: none; }
+.tl-days {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.tl-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+.tl-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+.tl-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--teal);
+  margin-bottom: 8px;
+}
+
+/* Steps */
+.step-list { display: flex; flex-direction: column; gap: 10px; }
+
+.step-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background .15s;
+}
+.step-header:hover { background: var(--gray-light); }
+.step-num {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--teal-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 500;
+  color: var(--teal-dark);
+  flex-shrink: 0;
+}
+.step-title {
+  font-size: 14px; font-weight: 500;
+  color: var(--text); flex: 1;
+}
+.step-badge {
+  font-size: 11px;
+  color: var(--teal-mid);
+  background: var(--teal-light);
+  padding: 3px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+.step-chevron {
+  font-size: 18px;
+  color: var(--text-muted);
+  transition: transform .2s;
+  line-height: 1;
+}
+.step-chevron.open { transform: rotate(180deg); }
+
+.step-body {
+  padding: 0 1.25rem 1.25rem 3.75rem;
+  display: none;
+  border-top: 1px solid var(--border);
+}
+.step-body.open { display: block; padding-top: 1rem; }
+.step-body p {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: .5rem;
+}
+.step-body ul {
+  padding-left: 1.1rem;
+  margin-bottom: .5rem;
+}
+.step-body ul li {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 4px;
+}
+.step-body strong { font-weight: 500; color: var(--text); }
+
+/* Mix table */
+.mix-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: .75rem 0;
+  font-size: 13px;
+}
+.mix-table th {
+  text-align: left;
+  padding: 6px 10px;
+  font-weight: 500;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+.mix-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.mix-table tr:last-child td { border-bottom: none; }
+.bar-wrap {
+  width: 80px; height: 6px;
+  background: var(--gray-light);
+  border-radius: 3px;
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: middle;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 3px;
+}
+
+/* Stop rules */
+.stop-high {
+  background: var(--red-light);
+  border: 1px solid var(--red-border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  margin-bottom: 8px;
+}
+.stop-mid {
+  background: var(--amber-light);
+  border: 1px solid var(--amber-border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+}
+.stop-title {
+  font-size: 13px; font-weight: 500;
+  margin-bottom: 8px;
+  display: flex; align-items: center; gap: 6px;
+}
+.stop-high .stop-title { color: var(--red-text); }
+.stop-mid .stop-title { color: var(--amber-text); }
+.stop-high ul li { font-size: 13px; color: var(--red-text); line-height: 1.6; margin-bottom: 3px; }
+.stop-mid ul li { font-size: 13px; color: var(--amber-text); line-height: 1.6; margin-bottom: 3px; }
+.stop-note {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: .75rem 0 0;
+}
+
+/* Notes */
+.note-list {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.note-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: .875rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.note-item:last-child { border-bottom: none; }
+.note-icon { font-size: 16px; margin-top: 1px; flex-shrink: 0; }
+.note-item p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+
+/* Form CTA */
+.form-cta {
+  background: var(--teal);
+  border-radius: var(--radius);
+  padding: 1.75rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+.form-cta-text h3 {
+  font-size: 16px; font-weight: 500;
+  color: #fff; margin-bottom: 4px;
+}
+.form-cta-text p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.75);
+}
+.form-btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--teal-dark);
+  font-size: 14px; font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 99px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity .15s;
+}
+.form-btn:hover { opacity: .9; }
+
+/* Responsive */
+@media (max-width: 520px) {
+  .purpose-grid { grid-template-columns: 1fr; }
+  .timeline { grid-template-columns: 1fr 1fr; }
+  .tl-item:nth-child(2) { border-right: none; }
+  .tl-item:nth-child(3) { border-top: 1px solid var(--border); }
+  .tl-item:nth-child(4) { border-top: 1px solid var(--border); border-right: none; }
+  .hero-title { font-size: 22px; }
+  .form-cta { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <div class="hero">
+    <div class="hero-eyebrow">產品試用 · 飼主指引</div>
+    <div class="hero-title">香豆豆腐貓砂<br>試用說明書</div>
+    <div class="hero-sub">感謝您參與本次試用測試。本說明書將引導您完成整個流程，幫助我們了解貓咪對香豆貓砂的接受度與安全性，作為產品研發的重要依據。</div>
+    <div class="hero-duration">⏱ 全程約 14–17 天</div>
+  </div>
+
+  <!-- 測試目的 -->
+  <div class="section-label">測試目的</div>
+  <div class="purpose-grid">
+    <div class="purpose-card">
+      <div class="purpose-icon">👃</div>
+      <p>觀察是否出現打噴嚏、流鼻水、眼睛或皮膚不適等身體反應</p>
+    </div>
+    <div class="purpose-card">
+      <div class="purpose-icon">🏠</div>
+      <p>記錄是否改變使用砂盆的行為，包含拒用或如廁猶豫</p>
+    </div>
+    <div class="purpose-card">
+      <div class="purpose-icon">📊</div>
+      <p>追蹤排尿／排便頻率是否明顯改變或出現憋尿跡象</p>
+    </div>
+    <div class="purpose-card">
+      <div class="purpose-icon">⭐</div>
+      <p>收集飼主對香味強度的主觀感受，作為產品上市評鑑依據</p>
+    </div>
+  </div>
+
+  <!-- 測試時程 -->
+  <div class="section-label">測試總時程</div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-days">第 0 天</div>
+      <div class="tl-name">嗅覺快篩</div>
+      <div class="tl-desc">放砂杯於砂盆旁，觀察初步反應</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-days">第 1–3 天</div>
+      <div class="tl-name">基線期</div>
+      <div class="tl-desc">繼續用原砂，記錄正常基準狀態</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-days">第 4–10 天</div>
+      <div class="tl-name">換砂導入</div>
+      <div class="tl-desc">逐步混入新砂，四個比例過渡</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-days">第 11–17 天</div>
+      <div class="tl-name">正式試用</div>
+      <div class="tl-desc">全面使用新砂，每日填寫記錄表</div>
+    </div>
+  </div>
+
+  <!-- 步驟說明 -->
+  <div class="section-label">步驟說明</div>
+  <div class="step-list">
+
+    <div class="step-card">
+      <div class="step-header" onclick="toggle(this)">
+        <div class="step-num">0</div>
+        <div class="step-title">測試前注意事項</div>
+        <div class="step-chevron open">&#8964;</div>
+      </div>
+      <div class="step-body open">
+        <p>整個測試期間，請維持以下事項<strong>不變</strong>，確保觀察結果的可靠性：</p>
+        <ul>
+          <li>砂盆數量不增減</li>
+          <li>清潔與鏟砂頻率不改變</li>
+          <li>砂盆位置與型式（開放／封閉）不移動</li>
+          <li>飼料種類不更換</li>
+          <li>若家中使用香氛或精油，請在每日記錄中如實回報</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header" onclick="toggle(this)">
+        <div class="step-num">1</div>
+        <div class="step-title">嗅覺接受度快篩</div>
+        <div class="step-badge">第 0 天・1 天</div>
+        <div class="step-chevron">&#8964;</div>
+      </div>
+      <div class="step-body">
+        <p><strong>目的：</strong>先確認貓咪對香味沒有強烈排斥，再進入正式測試。</p>
+        <ul>
+          <li>取約 50–100g 新砂，放在小杯子裡，<strong>擺在砂盆旁邊</strong>（不倒入砂盆）</li>
+          <li>觀察 5–10 分鐘：是否主動靠近嗅聞 / 明顯後退避開 / 連續打噴嚏或咳嗽</li>
+          <li>接下來 24 小時繼續留意是否出現呼吸道不適或強烈避開砂盆區域</li>
+        </ul>
+        <p style="color:#A32D2D;margin-top:.5rem;">⚠️ 若出現強烈排斥或明顯不適，請立即停止並聯絡研究人員，無需繼續後續步驟。</p>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header" onclick="toggle(this)">
+        <div class="step-num">2</div>
+        <div class="step-title">基線期紀錄</div>
+        <div class="step-badge">第 1–3 天・3 天</div>
+        <div class="step-chevron">&#8964;</div>
+      </div>
+      <div class="step-body">
+        <p>繼續使用原本貓砂，每日填寫記錄表（約 1–2 分鐘）：</p>
+        <ul>
+          <li>排尿次數 / 排便次數</li>
+          <li>是否有砂盆外排泄</li>
+          <li>是否有打噴嚏、流鼻水等狀況</li>
+        </ul>
+        <p>這三天的資料是貓咪「平常狀態」的基準值，後續比對時非常重要。</p>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header" onclick="toggle(this)">
+        <div class="step-num">3</div>
+        <div class="step-title">換砂導入期</div>
+        <div class="step-badge">第 4–10 天・7 天</div>
+        <div class="step-chevron">&#8964;</div>
+      </div>
+      <div class="step-body">
+        <p>逐步混入新砂，避免突然換砂造成排斥，分四個階段過渡：</p>
+        <table class="mix-table">
+          <thead>
+            <tr><th>階段</th><th>新砂</th><th>舊砂</th><th>比例示意</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>前期</td><td>25%</td><td>75%</td><td><span class="bar-wrap"><span class="bar-fill" style="width:25%"></span></span></td></tr>
+            <tr><td>中期</td><td>50%</td><td>50%</td><td><span class="bar-wrap"><span class="bar-fill" style="width:50%"></span></span></td></tr>
+            <tr><td>後期</td><td>75%</td><td>25%</td><td><span class="bar-wrap"><span class="bar-fill" style="width:75%"></span></span></td></tr>
+            <tr><td>完成</td><td>100%</td><td>—</td><td><span class="bar-wrap"><span class="bar-fill" style="width:100%"></span></span></td></tr>
+          </tbody>
+        </table>
+        <p>每個階段觀察反應穩定後再進入下一步；若有異狀，建議先調回前一個比例。</p>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header" onclick="toggle(this)">
+        <div class="step-num">4</div>
+        <div class="step-title">正式試用期</div>
+        <div class="step-badge">第 11–17 天・7 天</div>
+        <div class="step-chevron">&#8964;</div>
+      </div>
+      <div class="step-body">
+        <p>全面使用新貓砂，每日填寫記錄表（約 1–2 分鐘）：</p>
+        <ul>
+          <li>是否正常使用砂盆</li>
+          <li>排尿 / 排便次數</li>
+          <li>是否出現如廁猶豫或砂盆外排泄</li>
+          <li>是否出現打噴嚏、咳嗽、眼睛或皮膚不適</li>
+          <li>飼主對香味強度的主觀評分（1–5 分）</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 停止規則 -->
+  <div class="section-label">停止規則 — 任一符合請立即停用並回報</div>
+  <div class="stop-high">
+    <div class="stop-title">🔴 高風險（立即停止）</div>
+    <ul>
+      <li>24 小時內未見排尿</li>
+      <li>排尿明顯困難、疼痛或尿量極少</li>
+      <li>呼吸急促、喘鳴，或精神／食慾明顯下降</li>
+    </ul>
+  </div>
+  <div class="stop-mid" style="margin-top:8px;">
+    <div class="stop-title">🟡 中度風險（停止並回報）</div>
+    <ul>
+      <li>連續 2 次砂盆外排泄</li>
+      <li>連續 2 天明顯拒用砂盆或如廁猶豫</li>
+      <li>持續性打噴嚏、咳嗽、眼睛紅腫</li>
+    </ul>
+  </div>
+  <p class="stop-note">停止後請恢復使用原本貓砂，並透過每日記錄表的「事件回報」欄位說明狀況。</p>
+
+  <!-- 補充提醒 -->
+  <div class="section-label">補充提醒</div>
+  <div class="note-list">
+    <div class="note-item">
+      <div class="note-icon">💡</div>
+      <p>香味在開封初期可能較明顯，屬正常現象，通常數日後會趨於穩定。</p>
+    </div>
+    <div class="note-item">
+      <div class="note-icon">💨</div>
+      <p>建議砂盆周圍保持通風，避免香味在密閉空間累積。</p>
+    </div>
+    <div class="note-item">
+      <div class="note-icon">ℹ️</div>
+      <p>若家中同時使用香氛、精油或芳香劑，請務必在記錄中說明，以利後續分析。</p>
+    </div>
+  </div>
+
+  <!-- 每日記錄表 CTA -->
+  <div class="form-cta">
+    <div class="form-cta-text">
+      <h3>📋 每日記錄表</h3>
+      <p>每天填寫約 1–2 分鐘，填完直接送出即可。</p>
+    </div>
+    <a class="form-btn" href="YOUR_GOOGLE_FORM_LINK" target="_blank">填寫今日記錄 →</a>
+  </div>
+
+</div>
+
+<script>
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const chevron = header.querySelector('.step-chevron');
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  body.style.display = isOpen ? 'none' : 'block';
+  chevron.classList.toggle('open', !isOpen);
+}
+document.querySelectorAll('.step-body.open').forEach(b => b.style.display = 'block');
+</script>
+</body>
+</html>
